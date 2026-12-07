@@ -1,0 +1,46 @@
+# Security & Credentials
+.env
+**/.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Playwright Storage State & Session Files
+*-storage-state.json
+*.storage-state.json
+petalrank-storage-state.json
+linksprig-storage-state.json
+
+# Service Accounts, Billing & Secret Credential Files
+*-Billing_dashboard-*.json
+*service-account*.json
+*service_account*.json
+*credentials*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Environment & Dependencies
+venv/
+.venv/
+backend/venv/
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+dist-ssr/
+
+# Databases & System / Runtime Logs
+instance/
+backend/instance/
+*.db
+*.sqlite
+*.sqlite3
+*.sqbpro
+logs/
+*.log
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
